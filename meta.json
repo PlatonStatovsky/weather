@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "fetchedAt": "2026-12-12T07:59:45Z",
+ "ok": [
+  "forecast.json",
+  "alerts.json",
+  "radar_list.json"
+ ],
+ "errors": {},
+ "radar": [
+  {
+   "t": "2026-12-12 09:05:00",
+   "file": "radar/IMSRadar4GIS_202612120905_0.png",
+   "bytes": 2398
+  },
+  {
+   "t": "2026-12-12 09:10:00",
+   "file": "radar/IMSRadar4GIS_202612120910_0.png",
+   "bytes": 2424
+  },
+  {
+   "t": "2026-12-12 09:15:00",
+   "file": "radar/IMSRadar4GIS_202612120915_0.png",
+   "bytes": 2366
+  },
+  {
+   "t": "2026-12-12 09:20:00",
+   "file": "radar/IMSRadar4GIS_202612120920_0.png",
+   "bytes": 2529
+  },
+  {
+   "t": "2026-12-12 09:25:00",
+   "file": "radar/IMSRadar4GIS_202612120925_0.png",
+   "bytes": 2641
+  },
+  {
+   "t": "2026-12-12 09:30:00",
+   "file": "radar/IMSRadar4GIS_202612120930_0.png",
+   "bytes": 2510
+  },
+  {
+   "t": "2026-12-12 09:35:00",
+   "file": "radar/IMSRadar4GIS_202612120935_0.png",
+   "bytes": 2319
+  },
+  {
+   "t": "2026-12-12 09:40:00",
+   "file": "radar/IMSRadar4GIS_202612120940_0.png",
+   "bytes": 2708
+  },
+  {
+   "t": "2026-12-12 09:45:00",
+   "file": "radar/IMSRadar4GIS_202612120945_0.png",
+   "bytes": 2646
+  },
+  {
+   "t": "2026-12-12 09:50:00",
+   "file": "radar/IMSRadar4GIS_202612120950_0.png",
+   "bytes": 2522
+  }
+ ],
+ "composite": [
+  {
+   "t": "2026-12-12 09:30:00",
+   "file": "composite/radarComposite_202612120930.gif",
+   "bytes": 7375
+  },
+  {
+   "t": "2026-12-12 09:40:00",
+   "file": "composite/radarComposite_202612120940.gif",
+   "bytes": 7452
+  }
+ ]
+}
